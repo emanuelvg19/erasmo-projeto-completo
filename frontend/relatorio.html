@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relatório | Erasmo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" aria-label="Erasmo – página inicial">
+        <span class="logo logo-sm"><span>E</span><span class="o">R</span><span>A</span><span>S</span><span class="o">M</span><span>O</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="menu">
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="dicas.html">Dicas</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="relatorio.html" class="active">Relatório</a>
+        <a href="cadastro.html" class="cta">Cadastre-se</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>Relatório gerencial</h1>
+        <p>Visão geral de clientes, pedidos e faturamento</p>
+      </div>
+
+      <div id="aviso" class="alert" role="status" style="margin-top:30px"></div>
+
+      <div class="kpis">
+        <div class="kpi"><span>Clientes</span><strong id="kpi-clientes">–</strong></div>
+        <div class="kpi"><span>Pedidos</span><strong id="kpi-pedidos">–</strong></div>
+        <div class="kpi"><span>Faturamento</span><strong id="kpi-faturamento">–</strong></div>
+        <div class="kpi"><span>Ticket médio</span><strong id="kpi-ticket">–</strong></div>
+      </div>
+
+      <section class="panel">
+        <h2>Faturamento por categoria</h2>
+        <p class="sub">Soma dos itens vendidos agrupada por categoria de produto</p>
+        <div id="barras"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Detalhamento por categoria</h2>
+        <p class="sub">Pedidos, unidades vendidas e faturamento</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Categoria</th><th class="num">Pedidos</th><th class="num">Unidades</th><th class="num">Faturamento</th></tr></thead>
+            <tbody id="tb-categorias"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Produtos mais vendidos</h2>
+        <p class="sub">Ranking por faturamento</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Produto</th><th>Categoria</th><th class="num">Unidades</th><th class="num">Faturamento</th></tr></thead>
+            <tbody id="tb-produtos"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Melhores clientes</h2>
+        <p class="sub">Clientes que mais compraram</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Cliente</th><th>Cidade</th><th class="num">Pedidos</th><th class="num">Total gasto</th></tr></thead>
+            <tbody id="tb-clientes"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="logo logo-sm"><span>E</span><span class="o">R</span><span>A</span><span>S</span><span class="o">M</span><span>O</span></span>
+      <p class="serif">Cuidado, brilho e proteção para seu veículo</p>
+      <p>© <span id="ano"></span> Erasmo – Projeto acadêmico</p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/produtos-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/relatorio.js"></script>
+</body>
+</html>
